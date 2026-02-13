@@ -1,0 +1,24 @@
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
+
+# 忽略 Jupyter Notebook 的检查点
+.ipynb_checkpoints/
+
+# 忽略 HuggingFace 的缓存
+.cache/
+
+# 忽略所有隐藏文件（可选，看你需求）
+# .*
+
+# 🔥 忽略输出的模型权重文件夹 (这东西太大了，传不上去的)
+output/
+wandb/
+
+# 忽略虚拟环境
+venv/
+miniconda3/
+
+# 忽略临时数据
+*.log
+*.tmp

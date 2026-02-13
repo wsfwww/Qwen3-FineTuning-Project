@@ -1,0 +1,5 @@
+{"instruction": "请把这句话翻译成英文：你好，世界。", "input": "", "output": "Hello, world."}
+{"instruction": "写一个 Python 函数计算两个数的和。", "input": "", "output": "def add(a, b):\n    return a + b"}
+{"instruction": "解释什么是强化学习。", "input": "", "output": "强化学习是一种机器学习方法，通过智能体与环境交互来学习策略。"}
+{"instruction": "中国的首都是哪里？", "input": "", "output": "中国的首都是北京。"}
+{"instruction": "Who is the president of the US in 2020?", "input": "", "output": "Donald Trump was the president."}
